@@ -106,7 +106,7 @@ flowchart TB
 
 ```mermaid
 flowchart LR
-    Application["Client application"] -->|2. Create, get or list products| Products["Products service"]
+    Application["Client application"] -->|1. Create, get or list products| Products["Products service"]
     Orders["Orders service"] -->|3. Get product by code| Products
     Products -->|2. Save or retrieve products| Database[("PostgreSQL<br/>ecommerceproducts")]
 ```
